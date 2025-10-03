@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz sobre a Resolução nº 850/2021 - Teletrabalho TJ-SP</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .justificativa {
+            transition: max-height 0.5s ease-in-out, opacity 0.5s ease-in-out;
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+        }
+        .justificativa.visivel {
+            max-height: 1000px; /* Adjust as needed */
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <div class="container mx-auto p-4 sm:p-6 md:p-8">
+        <header class="text-center mb-8">
+            <h1 class="text-3xl sm:text-4xl font-bold text-blue-800">Quiz: Resolução nº 850/2021 do TJ-SP</h1>
+            <p class="text-md sm:text-lg text-gray-600 mt-2">Teste seus conhecimentos sobre as regras de Teletrabalho.</p>
+        </header>
+
+        <main id="quiz-container" class="space-y-6">
+            <!-- As perguntas serão inseridas aqui via JavaScript -->
+        </main>
+    </div>
+
+    <script>
+        const quizData = [
+            // Pergunta 1
+            {
+                pergunta: "Questão 1: Mariana, servidora do TJ-SP, foi autorizada a trabalhar em regime de teletrabalho. Ela realiza suas atividades funcionais a partir de sua residência, utilizando seu computador pessoal conectado aos sistemas do Tribunal por meio de um ambiente virtual seguro. Com base na Resolução nº 850/2021, como é definida a modalidade de trabalho de Mariana?",
+                alternativas: [
+                    "A) Trabalho remoto, caracterizado pela execução de tarefas em ambiente físico alternativo, com comparecimento obrigatório semanal à unidade.",
+                    "B) Home office, definido como a prestação de serviços na residência do empregado, com infraestrutura fornecida pelo Tribunal.",
+                    "C) Teletrabalho, entendido como a realização das atividades funcionais fora das dependências físicas do Tribunal, por meio de ambiente virtual.",
+                    "D) Trabalho a distância, que compreende qualquer atividade realizada fora da sede do Tribunal, incluindo trabalhos de campo e vistorias externas.",
+                    "E) Regime especial de trabalho, aplicável apenas em situações de emergência, como pandemias, e formalizado por ato da Presidência."
+                ],
+                justificativa: "A Resolução define expressamente o teletrabalho como a realização das atividades funcionais de servidores e magistrados fora das dependências físicas das unidades do Tribunal de Justiça, por meio de um ambiente virtual. A alternativa C corresponde exatamente a essa definição.",
+                referencia: "Art. 1º, Página 2."
+            },
+            // Pergunta 2
+            {
+                pergunta: "Questão 2: A gestão do TJ-SP está avaliando os resultados da implementação do teletrabalho. Um relatório destaca o aumento da satisfação dos servidores, a redução de emissão de gases poluentes devido à diminuição de deslocamentos e um notável incremento na celeridade processual. De acordo com o Art. 2º da Resolução nº 850/2021, qual dos itens a seguir NÃO representa um dos objetivos do teletrabalho?",
+                alternativas: [
+                    "A) Aumentar a produtividade e a qualidade de trabalho dos servidores e magistrados.",
+                    "B) Conceder, de forma obrigatória, auxílio-transporte para cobrir despesas com internet e energia elétrica.",
+                    "C) Contribuir para a melhoria de programas socioambientais e ampliar as possibilidades de trabalho a pessoas com dificuldade de deslocamento.",
+                    "D) Promover mecanismos de motivação e comprometimento com as metas da instituição.",
+                    "E) Propiciar melhor qualidade de vida a servidores e magistrados e promover a cultura orientada a resultados."
+                ],
+                justificativa: "O Art. 2º da Resolução elenca oito objetivos do teletrabalho, entre os quais estão o aumento da produtividade (inciso III), a contribuição para programas socioambientais (inciso IV), a ampliação do trabalho para pessoas com dificuldade de deslocamento (inciso V), a promoção de motivação (inciso II) e a melhoria da qualidade de vida (inciso VI). A alternativa B está incorreta porque a concessão de auxílio-transporte é expressamente vedada no regime de teletrabalho (conforme Art. 3º), e não há previsão de auxílio para despesas com internet ou energia, que correm por conta do servidor.",
+                referencia: "Art. 2º, Página 2."
+            },
+            // Pergunta 3
+            {
+                pergunta: "Questão 3: Carlos, Escrevente Técnico Judiciário, teve seu pedido de teletrabalho deferido. Ao receber seu holerite do primeiro mês nessa modalidade, ele notou que o valor do auxílio-alimentação foi mantido, mas o valor referente ao auxílio-transporte foi suprimido. A ação do Departamento de Pagamento do TJ-SP está correta segundo a Resolução nº 850/2021?",
+                alternativas: [
+                    "A) Não, pois o servidor em teletrabalho tem direito a todos os benefícios, sem exceção.",
+                    "B) Sim, pois o regime de teletrabalho assegura os mesmos direitos do trabalho presencial, incluindo auxílio-alimentação, mas excetuando o auxílio-transporte.",
+                    "C) Não, pois ambos os auxílios deveriam ter sido suprimidos, uma vez que o trabalho é realizado em casa.",
+                    "D) Parcialmente, pois o auxílio-alimentação deveria ser pago com 50% de desconto, e o auxílio-transporte, suprimido.",
+                    "E) Sim, mas apenas se o servidor residir na mesma comarca de sua lotação; caso contrário, o auxílio-transporte seria devido."
+                ],
+                justificativa: "O Art. 3º é explícito ao afirmar que o regime de teletrabalho assegurará a quem o realize os mesmos direitos do regime de trabalho presencial, inclusive o auxílio-alimentação, com a única exceção do auxílio-transporte. A lógica é que a necessidade de alimentação persiste, mas a despesa com deslocamento para o local de trabalho deixa de existir. Portanto, a manutenção do auxílio-alimentação e a supressão do auxílio-transporte estão em total conformidade com a norma.",
+                referencia: "Art. 3º, Página 3."
+            },
+            // Pergunta 4
+            {
+                pergunta: "Questão 4: Para viabilizar o teletrabalho de um grupo de servidores, um gestor de unidade solicitou à administração do TJ-SP a compra de notebooks e a contratação de planos de internet de alta velocidade para a residência dos funcionários, argumentando que isso aumentaria a produtividade. Com base nos Artigos 4º e 5º da Resolução nº 850/2021, o pedido do gestor pode ser atendido?",
+                alternativas: [
+                    "A) Sim, pois o Tribunal deve prover os meios necessários para a execução do trabalho, seja ele presencial ou remoto.",
+                    "B) Não, pois o regime de teletrabalho não será permitido se implicar qualquer despesa ao Tribunal de Justiça de São Paulo.",
+                    "C) Sim, mas apenas para os servidores que não possuem condições financeiras de arcar com os custos, mediante comprovação.",
+                    "D) Não, o Tribunal não pode comprar os equipamentos, mas deve reembolsar os servidores pelas despesas comprovadas.",
+                    "E) Sim, desde que haja dotação orçamentária e a compra seja aprovada pela Presidência do Tribunal."
+                ],
+                justificativa: "A Resolução estabelece o princípio do custo zero para o Tribunal. O Art. 4º veda expressamente o teletrabalho que implique qualquer despesa ao TJ-SP. O Art. 5º complementa, determinando que servidores e magistrados em teletrabalho deverão, às suas próprias expensas e sob sua responsabilidade, providenciar toda a estrutura necessária para o desempenho de suas atividades, incluindo computadores e provedores de internet. Portanto, o pedido do gestor é contrário à norma e não pode ser atendido.",
+                referencia: "Art. 4º e Art. 5º, Página 3."
+            },
+            // Pergunta 5
+            {
+                pergunta: "Questão 5: Um servidor em teletrabalho teve seu computador pessoal danificado por uma sobrecarga de energia em sua residência. Ele alega que o equipamento era utilizado exclusivamente para as atividades do Tribunal e solicita que o TJ-SP cubra os custos do conserto. Qual é a responsabilidade do TJ-SP nesta situação, conforme a Resolução nº 850/2021?",
+                alternativas: [
+                    "A) O TJ-SP deve arcar com 50% do custo, pois o dano ocorreu durante o horário de expediente.",
+                    "B) O TJ-SP não tem qualquer responsabilidade, pois cabe ao servidor, às suas expensas, providenciar e manter os equipamentos necessários.",
+                    "C) O TJ-SP deve fornecer um equipamento de substituição enquanto o do servidor está em conserto.",
+                    "D) A responsabilidade é do TJ-SP, pois o servidor estava a serviço do Tribunal no momento do incidente.",
+                    "E) O TJ-SP deve abrir um processo administrativo para apurar a responsabilidade e, se for o caso, ressarcir o servidor."
+                ],
+                justificativa: "O Art. 5º da Resolução é claro ao estabelecer que os servidores e magistrados em regime de teletrabalho devem, 'às suas expensas e sob sua responsabilidade', providenciar o necessário para o desempenho de suas atividades, o que inclui computadores e fonte de alimentação energética. Isso implica que a manutenção, o conserto ou a substituição de equipamentos pessoais utilizados para o teletrabalho são de responsabilidade exclusiva do servidor, não cabendo ao TJ-SP arcar com nenhum custo.",
+                referencia: "Art. 5º, Página 3."
+            },
+            // Pergunta 6
+            {
+                pergunta: "Questão 6: Um juiz e o gestor de uma unidade de 1º grau discordam sobre a interpretação do percentual máximo de servidores em teletrabalho aplicável à sua unidade. O gestor alega que a norma é ambígua e pretende levar a questão a uma instância superior para decisão. De acordo com o Art. 6º da Resolução, a quem compete decidir sobre eventuais dissensos acerca da aplicação da norma?",
+                alternativas: [
+                    "A) À Corregedoria Geral da Justiça, em qualquer caso.",
+                    "B) Ao Conselho Superior da Magistratura, por se tratar de matéria administrativa.",
+                    "C) À Presidência do Tribunal de Justiça.",
+                    "D) A uma comissão paritária formada por servidores e magistrados.",
+                    "E) Ao Grupo de Acompanhamento do Teletrabalho - GA-Tel."
+                ],
+                justificativa: "O Art. 6º estabelece que 'eventuais dissensos acerca da aplicação da presente Resolução serão decididos pela Presidência'. A norma também prevê que a Corregedoria Geral da Justiça será ouvida previamente nas matérias relacionadas ao teletrabalho de magistrados (Capítulo III), mas a decisão final compete à Presidência.",
+                referencia: "Art. 6º, Página 3."
+            },
+            // Pergunta 7
+            {
+                pergunta: "Questão 7: Um magistrado de 1ª instância, em regime de teletrabalho, tem um dissenso com a Corregedoria Geral da Justiça sobre sua escala de comparecimento presencial. A questão é levada à Presidência para uma decisão final. No processo de decisão deste dissenso, qual é o procedimento correto a ser seguido pela Presidência, conforme o Art. 6º?",
+                alternativas: [
+                    "A) A Presidência deve decidir monocraticamente, sem necessidade de consultar outros órgãos.",
+                    "B) A Presidência deve decidir, mas é obrigada a ouvir previamente a Corregedoria Geral da Justiça, pois a matéria trata do Capítulo III.",
+                    "C) A Presidência deve submeter a decisão ao Órgão Especial, por envolver um magistrado.",
+                    "D) A decisão deve ser tomada em conjunto pela Presidência e pela Corregedoria, em deliberação conjunta.",
+                    "E) A Presidência deve solicitar um parecer ao Grupo de Acompanhamento do Teletrabalho (GA-Tel) antes de decidir."
+                ],
+                justificativa: "O Art. 6º determina que os dissensos serão decididos pela Presidência. No entanto, ele estabelece uma condição específica: 'ouvida previamente a Corregedoria Geral da Justiça nas matérias de que trata o Capítulo III da presente Resolução'. Como o Capítulo III regulamenta o regime de teletrabalho de magistrados, e o dissenso em questão envolve um magistrado, a consulta prévia à Corregedoria é um passo obrigatório no procedimento decisório da Presidência.",
+                referencia: "Art. 6º, Página 3."
+            },
+            // Pergunta 8
+            {
+                pergunta: "Questão 8: O TJ-SP está implementando o teletrabalho e, entre os seus objetivos, busca promover uma cultura organizacional focada em entregas e eficiência, em vez de apenas no cumprimento de horários. Qual objetivo do teletrabalho, listado no Art. 2º, está diretamente relacionado a essa mudança cultural?",
+                alternativas: [
+                    "A) Reduzir tempo e custo de deslocamento até o local de trabalho.",
+                    "B) Contribuir para a melhoria de programas socioambientais.",
+                    "C) Ampliar as possibilidades de trabalho a pessoas com dificuldade de deslocamento.",
+                    "D) Promover a cultura orientada a resultados, com foco no incremento da eficiência e da efetividade dos serviços prestados à sociedade.",
+                    "E) Propiciar melhor qualidade de vida a servidores e magistrados."
+                ],
+                justificativa: "O inciso VII do Art. 2º estabelece como um dos objetivos do teletrabalho 'promover a cultura orientada a resultados, com foco no incremento da eficiência e da efetividade dos serviços prestados à sociedade'. Esta alternativa descreve exatamente a mudança de uma cultura baseada em presença física para uma cultura baseada em desempenho e entregas, que é um dos pilares do teletrabalho moderno.",
+                referencia: "Art. 2º, inciso VII, Página 3."
+            },
+            // Pergunta 9
+            {
+                pergunta: "Questão 9: Um servidor recém-aprovado no concurso do TJ-SP, ao tomar posse, informa que já possui em sua residência uma estrutura completa de escritório e gostaria de iniciar suas atividades diretamente em teletrabalho. Com base no princípio geral de custeio do teletrabalho, a disponibilidade de estrutura própria pelo servidor é suficiente para a concessão?",
+                alternativas: [
+                    "A) Sim, pois o principal requisito é não gerar despesas para o Tribunal.",
+                    "B) Não, a concessão depende de outros fatores, mas a responsabilidade de custeio pelo servidor é uma premissa fundamental do regime.",
+                    "C) Sim, e o Tribunal deve pagar uma ajuda de custo mensal para a manutenção dos equipamentos.",
+                    "D) Não, pois o Tribunal exige que os equipamentos sejam homologados pela Secretaria de Tecnologia da Informação antes do uso.",
+                    "E) Não, pois todos os servidores devem obrigatoriamente passar por um período de trabalho presencial antes de solicitar o teletrabalho."
+                ],
+                justificativa: "Os Artigos 4º e 5º estabelecem que o teletrabalho não pode gerar despesas para o TJ-SP e que o servidor é responsável por toda a infraestrutura. Essa é uma condição necessária, mas não suficiente. A concessão do teletrabalho é um ato discricionário da Administração ('no interesse e a critério da Administração', Art. 10) e depende de outros requisitos, como não estar no primeiro ano do estágio probatório (Art. 11, VI). Portanto, embora a posse da estrutura seja um pré-requisito, ela não garante a concessão automática.",
+                referencia: "Art. 4º e Art. 5º, Página 3."
+            },
+            // Pergunta 10
+            {
+                pergunta: "Questão 10: Durante um debate sobre a Resolução nº 850/2021, um participante argumenta que a norma foi criada exclusivamente para beneficiar os servidores. Outro participante discorda, afirmando que a norma tem múltiplos propósitos, incluindo benefícios para a própria instituição e para a sociedade. Qual dos 'considerandos' (preâmbulo) da Resolução melhor sustenta o argumento do segundo participante?",
+                alternativas: [
+                    "A) A preocupação com a qualidade de vida e consequentes reflexos na produtividade de servidores e magistrados.",
+                    "B) A significativa redução de gastos, observada com a implementação provisória do teletrabalho durante a pandemia.",
+                    "C) As dificuldades que envolvem a mobilidade urbana, em especial nos grandes centros.",
+                    "D) A equivalência dos efeitos jurídicos do trabalho realizado de forma remota àqueles da atividade presencial.",
+                    "E) A experiência obtida e os resultados alcançados com a realização do trabalho à distância durante a pandemia."
+                ],
+                justificativa: "O preâmbulo da Resolução lista várias justificativas para sua criação. Embora todas as opções sejam mencionadas, a 'significativa redução de gastos, observada com a implementação provisória do teletrabalho' é o argumento mais forte que demonstra um benefício direto e mensurável para a própria instituição (TJ-SP), e não apenas para os servidores. Isso sustenta a visão de que a norma tem múltiplos propósitos, incluindo a eficiência administrativa e a economia de recursos públicos.",
+                referencia: "Preâmbulo ('Considerandos'), Página 2."
+            },
+            // Pergunta 11
+            {
+                pergunta: "Questão 11: Um servidor em teletrabalho precisa acessar um sistema legado do TJ-SP que exige um software específico. Ele verifica que a licença do software em seu computador pessoal expirou. Ele solicita à Secretaria de Tecnologia da Informação (STI) que forneça uma nova licença. Com base no Art. 5º, como a STI deve proceder?",
+                alternativas: [
+                    "A) A STI deve fornecer a licença, pois se trata de um software institucional necessário para o trabalho.",
+                    "B) A STI deve negar o fornecimento, pois o servidor é responsável por todo o software necessário em seu equipamento.",
+                    "C) A STI deve orientar o servidor a adquirir o software e depois solicitar o reembolso, que será aprovado pela Presidência.",
+                    "D) A STI deve fornecer a licença, mas descontar o valor correspondente do salário do servidor.",
+                    "E) A STI deve avaliar se o software é essencial; se for, o servidor deverá comparecer à unidade para utilizar um computador do Tribunal."
+                ],
+                justificativa: "O Art. 5º estabelece que servidores em teletrabalho devem, às suas expensas, providenciar o quanto necessário para o desempenho de suas atividades, incluindo, de forma exemplificativa, 'hardware, software'. Embora o TJ-SP possa fornecer acesso a sistemas via web ou VPN, a responsabilidade pela manutenção do ambiente de trabalho local, incluindo licenças de software instaladas na máquina pessoal, recai sobre o servidor.",
+                referencia: "Art. 5º, Página 3."
+            },
+            // Pergunta 12
+            {
+                pergunta: "Questão 12: O TJ-SP está planejando uma campanha de conscientização sobre os benefícios do teletrabalho. A campanha visa destacar como a modalidade contribui para as metas de sustentabilidade do Poder Judiciário. Qual objetivo do teletrabalho, previsto no Art. 2º, deve ser o foco principal desta campanha?",
+                alternativas: [
+                    "A) Promover mecanismos de motivação e comprometimento com as metas da instituição.",
+                    "B) Aumentar a produtividade e a qualidade de trabalho.",
+                    "C) Contribuir para a melhoria de programas socioambientais, com a diminuição de poluentes e a redução no consumo de água, energia elétrica e papel.",
+                    "D) Ampliar as possibilidades de trabalho a pessoas com dificuldade de deslocamento.",
+                    "E) Reduzir tempo e custo de deslocamento até o local de trabalho."
+                ],
+                justificativa: "O inciso IV do Art. 2º menciona explicitamente o objetivo de 'contribuir para a melhoria de programas socioambientais, com a diminuição de poluentes e a redução no consumo de água, esgoto, energia elétrica, papel e outros bens e serviços'. Este objetivo está diretamente alinhado com as metas de sustentabilidade.",
+                referencia: "Art. 2º, inciso IV, Página 2."
+            },
+             // Pergunta 13
+            {
+                pergunta: "Questão 13: Um grupo de servidores em teletrabalho alega que, por não utilizarem as instalações físicas do Tribunal, deveriam receber uma 'ajuda de custo' compensatória, pois estão economizando recursos para o TJ-SP. Esta alegação encontra amparo na Resolução nº 850/2021?",
+                alternativas: [
+                    "A) Sim, o Art. 4º prevê uma compensação financeira a ser definida pela Presidência.",
+                    "B) Não, a Resolução proíbe qualquer despesa para o Tribunal e estabelece que o servidor arcará com seus próprios custos.",
+                    "C) Sim, mas apenas para os servidores que comprovarem um aumento significativo em suas contas de consumo doméstico.",
+                    "D) Não, a Resolução é omissa sobre o tema, cabendo à Presidência decidir em caso de requerimento.",
+                    "E) Parcialmente, pois a ajuda de custo é vedada, mas o servidor tem direito a um acréscimo no auxílio-alimentação."
+                ],
+                justificativa: "A alegação não tem amparo. O Art. 4º é taxativo ao afirmar que o teletrabalho 'NÃO SERÁ permitido se implicar qualquer despesa ao Tribunal de Justiça de São Paulo'. O Art. 5º reforça que o servidor deve providenciar a estrutura necessária 'às suas expensas'.",
+                referencia: "Art. 4º e Art. 5º, Página 3."
+            },
+            // Pergunta 14
+            {
+                pergunta: "Questão 14: Um servidor que atua em uma unidade de atendimento ao público, cujas atribuições exigem a consulta constante a processos físicos e o contato direto com advogados no balcão, solicita a adesão ao teletrabalho. Com base no Art. 8º, § 1º, o pedido deste servidor pode ser negado com qual fundamento?",
+                alternativas: [
+                    "A) O servidor não possui a estrutura tecnológica mínima exigida pela STI.",
+                    "B) As atribuições do cargo devem ser executadas exclusivamente nos prédios da Corte.",
+                    "C) O servidor não atingiu a meta de produtividade no último mês.",
+                    "D) A unidade já atingiu o percentual máximo de servidores em teletrabalho.",
+                    "E) O servidor está no segundo ano do estágio probatório."
+                ],
+                justificativa: "O § 1º do Art. 8º estabelece uma exclusão importante: 'NÃO se enquadram no conceito de teletrabalho as atividades que, em virtude da natureza do cargo ou das atribuições da unidade de lotação, [...] devam ser executadas exclusivamente nos prédios da Corte'. As atividades descritas no cenário (manuseio de processos físicos, atendimento de balcão) se encaixam perfeitamente nessa exceção.",
+                referencia: "Art. 8º, § 1º, Página 4."
+            },
+            // Pergunta 15
+            {
+                pergunta: "Questão 15: A jornada de trabalho de um servidor do TJ-SP é das 9h às 17h. Ao aderir ao teletrabalho, ele decide cumprir suas tarefas durante a madrugada, das 22h às 6h. A conduta do servidor está de acordo com a Resolução nº 850/2021?",
+                alternativas: [
+                    "A) Sim, desde que ele cumpra a meta de produtividade estabelecida.",
+                    "B) Sim, pois o teletrabalho permite flexibilidade total de horário.",
+                    "C) Não, pois a jornada diária de trabalho deve ser cumprida no horário de expediente forense fixado pelo Conselho Superior da Magistratura.",
+                    "D) Não, pois o trabalho noturno em teletrabalho geraria direito a adicional noturno, o que é vedado.",
+                    "E) Sim, desde que previamente acordado com o gestor da unidade."
+                ],
+                justificativa: "O § 3º do Art. 8º é claro ao determinar que 'a jornada diária de trabalho será cumprida no horário de expediente forense fixado pelo C. Conselho Superior da Magistratura'. Portanto, o servidor em teletrabalho não tem liberdade para escolher seu horário de trabalho.",
+                referencia: "Art. 8º, § 3º, Página 4."
+            },
+            // Pergunta 16
+            {
+                pergunta: "Questão 16: Uma unidade judiciária de 1º Grau, que não é um gabinete, possui em seu quadro 9 Escreventes Técnicos Judiciários. O gestor da unidade deseja colocar o maior número possível de servidores em regime de teletrabalho. Qual é o número máximo de escreventes que podem atuar em teletrabalho simultaneamente nesta unidade?",
+                alternativas: ["A) 4 servidores.", "B) 5 servidores.", "C) 6 servidores.", "D) 7 servidores.", "E) 9 servidores, a critério do gestor."],
+                justificativa: "O Art. 9º, inciso III, estabelece que nas unidades de 1º Grau (com exceção dos gabinetes), a quantidade de servidores em teletrabalho será de até 50% do quadro. O cálculo é 50% de 9, o que resulta em 4,5. A mesma norma determina que as frações devem ser arredondadas 'para o 1º número inteiro IMEDIATAMENTE SUPERIOR'. Portanto, 4,5 é arredondado para 5.",
+                referencia: "Art. 9º, inciso III, Página 4."
+            },
+            // Pergunta 17
+            {
+                pergunta: "Questão 17: Uma unidade administrativa vinculada diretamente à Vice-Presidência do TJ-SP possui 12 servidores. O gestor pretende autorizar o teletrabalho para 9 deles. A proposta do gestor está de acordo com os limites percentuais da Resolução?",
+                alternativas: [
+                    "A) Não, o limite para qualquer unidade é de 50%.",
+                    "B) Sim, pois o limite para unidades vinculadas à Vice-Presidência é de até 70%, e a majoração é possível com aprovação da Presidência.",
+                    "C) Não, o limite é de 70%, mas a majoração depende de aprovação da Presidência.",
+                    "D) Sim, pois 70% de 12 é 8,4, que, arredondado para o inteiro imediatamente superior, resulta em 9. A proposta está dentro do limite regular.",
+                    "E) Não, pois frações devem ser sempre arredondadas para o número inteiro imediatamente inferior."
+                ],
+                justificativa: "O Art. 9º, inciso II, fixa o limite de até 70% para unidades vinculadas diretamente à Presidência, Vice-Presidência, etc. O cálculo é 70% de 12 = 8,4. A norma especifica que as frações devem ser arredondadas 'para o 1º número inteiro IMEDIATAMENTE SUPERIOR'. Assim, 8,4 é arredondado para 9. A proposta está no limite.",
+                referencia: "Art. 9º, inciso II, Página 4."
+            },
+            // Pergunta 18
+            {
+                pergunta: "Questão 18: Em um gabinete de Desembargador com 5 assistentes, todos manifestam interesse em aderir ao teletrabalho. O Desembargador decide autorizar que todos os 5 trabalhem remotamente. A decisão do Desembargador é válida?",
+                alternativas: [
+                    "A) Não, pois deve respeitar o limite de 70%.",
+                    "B) Não, pois é obrigatória a manutenção de ao menos um servidor em trabalho presencial.",
+                    "C) Sim, pois nos gabinetes, o número de servidores em teletrabalho será definido pelo Juiz ou Desembargador, sem um limite percentual fixo.",
+                    "D) Não, a decisão precisa ser submetida e aprovada pela Presidência da Seção.",
+                    "E) Sim, mas apenas se for implementado um sistema de revezamento."
+                ],
+                justificativa: "O Art. 9º, inciso IV, estabelece uma regra específica para gabinetes: 'nos gabinetes, o número de servidores (as) em teletrabalho será definido pelo(a) Juiz(a) ou Desembargador(a)'. Isso significa que os limites percentuais não se aplicam a essas unidades, cabendo ao magistrado a decisão.",
+                referencia: "Art. 9º, inciso IV, Página 4."
+            },
+            // Pergunta 19
+            {
+                pergunta: "Questão 19: Em uma unidade de 1º Grau, o número de servidores interessados em teletrabalho excedeu o limite. O gestor decidiu implementar um sistema de rodízio semanal. A conduta do gestor é permitida?",
+                alternativas: [
+                    "A) Não, o gestor deve escolher os servidores com perfil mais adequado e mantê-los fixos.",
+                    "B) Sim, a Resolução faculta ao gestor propor um revezamento entre os servidores, desde que as porcentagens diárias sejam observadas.",
+                    "C) Não, qualquer sistema de revezamento precisa de autorização da SGP.",
+                    "D) Sim, mas o revezamento só pode ocorrer mensalmente.",
+                    "E) Não, pois o teletrabalho vigora por tempo indeterminado."
+                ],
+                justificativa: "O Art. 9º, inciso V, faculta ao gestor propor um revezamento entre os servidores, observadas diariamente as porcentagens definidas para o teletrabalho. A ação do gestor está, portanto, expressamente prevista e autorizada.",
+                referencia: "Art. 9º, inciso V, Página 4."
+            },
+            // Pergunta 20
+            {
+                pergunta: "Questão 20: Um servidor em teletrabalho alega que, por superar sua meta de produtividade em 30%, tem direito ao pagamento de horas extras. A reivindicação do servidor procede?",
+                alternativas: [
+                    "A) Sim, a superação da meta garante o pagamento de horas extras.",
+                    "B) Não, o alcance da meta equivale ao cumprimento da jornada, e a superação dela não implica pagamento de horas extras ou formação de banco de horas.",
+                    "C) Parcialmente, ele não tem direito a horas extras, mas pode formar um banco de horas.",
+                    "D) Sim, mas apenas se a superação da meta for superior a 50%.",
+                    "E) Não, a superação da meta gera apenas um conceito positivo na avaliação de desempenho."
+                ],
+                justificativa: "O Art. 9º, inciso X, é taxativo ao afirmar que 'o alcance da meta de produtividade [...] equivale ao cumprimento de sua jornada de trabalho e a superação dela NÃO IMPLICA pagamento de gratificação de horas extras ou a formação de banco de horas'.",
+                referencia: "Art. 9º, inciso X, Página 5."
+            },
+             // Pergunta 21
+            {
+                pergunta: "Questão 21: Um gestor de unidade estabelece que as reuniões de acompanhamento com sua equipe em teletrabalho ocorrerão a cada dois meses. A frequência estabelecida pelo gestor está de acordo com a Resolução?",
+                alternativas: [
+                    "A) Sim, a periodicidade das reuniões é de livre acordo entre gestor e servidor.",
+                    "B) Não, a Resolução exige que as reuniões virtuais ocorram com periodicidade mínima mensal.",
+                    "C) Sim, desde que o acompanhamento da produtividade seja feito diariamente.",
+                    "D) Não, as reuniões devem ser obrigatoriamente semanais.",
+                    "E) Sim, pois a norma prevê reuniões periódicas, sem especificar um intervalo."
+                ],
+                justificativa: "O Art. 9º, inciso VI, determina a 'realização de reuniões virtuais [...] com periodicidade MÍNIMA MENSAL'. Ao estabelecer reuniões bimestrais, o gestor está descumprindo a frequência mínima exigida.",
+                referencia: "Art. 9º, inciso VI, Página 5."
+            },
+            // Pergunta 22
+            {
+                pergunta: "Questão 22: Um servidor em teletrabalho costuma almoçar às 11h30 e retornar ao trabalho às 12h. A prática do servidor está correta?",
+                alternativas: [
+                    "A) Sim, desde que cumpra os 30 minutos de intervalo, o horário é livre.",
+                    "B) Sim, pois o período entre 12h e 14h é preferencial, mas não obrigatório.",
+                    "C) Não, o intervalo para almoço deve ocorrer, obrigatoriamente, no período compreendido entre 12h e 14h.",
+                    "D) Não, o intervalo deve ser de no mínimo 1 hora.",
+                    "E) Sim, se houver autorização prévia e expressa do gestor."
+                ],
+                justificativa: "O Art. 9º, inciso VIII, estipula que o intervalo para almoço 'deverá ocorrer, OBRIGATORIAMENTE, no período compreendido entre 12h e 14h'.",
+                referencia: "Art. 9º, inciso VIII, Página 5."
+            },
+            // Pergunta 23
+            {
+                pergunta: "Questão 23: Durante o intervalo de almoço de um servidor em teletrabalho, seu chefe agenda uma reunião para as 13h do mesmo dia. O agendamento está em conformidade com a Resolução?",
+                alternativas: [
+                    "A) Sim, pois o chefe tem a prerrogativa de convocar reuniões a qualquer momento.",
+                    "B) Sim, desde que a reunião não ultrapasse 15 minutos.",
+                    "C) Não, pois é vedado no período de almoço o agendamento de reuniões ou contato com o servidor, salvo situação de urgência.",
+                    "D) Não, pois reuniões devem ser agendadas com no mínimo 24 horas de antecedência.",
+                    "E) Sim, pois o servidor deve permanecer à disposição."
+                ],
+                justificativa: "O inciso VIII do Art. 9º veda o agendamento de reuniões ou contato com o servidor durante o período de almoço, 'SALVO situação de urgência'.",
+                referencia: "Art. 9º, inciso VIII, Página 5."
+            },
+            // Pergunta 24
+            {
+                pergunta: "Questão 24: Um servidor em teletrabalho esquece de realizar o log off. Qual a implicação do log in e log off para o servidor em teletrabalho?",
+                alternativas: [
+                    "A) São meros registros de acesso, sem valor para o ponto.",
+                    "B) O log in e o log off equivalem ao registro obrigatório de seu ponto, observados os horários de entrada e saída.",
+                    "C) O esquecimento do log off gera automaticamente o pagamento de horas extras.",
+                    "D) O servidor receberá uma advertência.",
+                    "E) O dia será computado como falta."
+                ],
+                justificativa: "O Art. 9º, inciso IX, estabelece que a frequência do servidor em teletrabalho 'será registrada com o 'log in' e o 'log off' realizados no sistema, que EQUIVALERÁ ao registro obrigatório de seu ponto'.",
+                referencia: "Art. 9º, inciso IX, Página 5."
+            },
+            // Pergunta 25
+            {
+                pergunta: "Questão 25: Joana, servidora do TJ-SP, preenche o requerimento para teletrabalho. A partir de quando ela pode começar a trabalhar de casa?",
+                alternativas: [
+                    "A) Imediatamente após a autorização da gestora.",
+                    "B) Após 10 dias úteis.",
+                    "C) Ela deve permanecer em trabalho presencial até a publicação da autorização do teletrabalho no Diário da Justiça Eletrônico (DJE).",
+                    "D) No primeiro dia do mês subsequente ao pedido.",
+                    "E) Após a desativação de sua estação de trabalho presencial."
+                ],
+                justificativa: "O § 8º do Art. 10 é específico: 'DEVERÃO permanecer em trabalho presencial até a publicação da autorização do teletrabalho os(as) servidores(as) que o requereram'. A publicação no DJE é o ato que formaliza o início legal do regime.",
+                referencia: "Art. 10, § 8º, Página 6."
+            },
+            // Pergunta 26
+            {
+                pergunta: "Questão 26: Após 45 dias do início do teletrabalho de um servidor, a estação de trabalho física dele continua montada e ociosa. Qual procedimento o gestor pode adotar?",
+                alternativas: [
+                    "A) Manter a estação ativa indefinidamente.",
+                    "B) Solicitar a desativação da estação de trabalho e a devolução do equipamento à STI, pois o prazo de 30 dias já decorreu.",
+                    "C) Aguardar o prazo de 6 meses para solicitar a desativação.",
+                    "D) O gestor não pode fazer nada; a desativação é automática.",
+                    "E) Vender o equipamento em leilão interno."
+                ],
+                justificativa: "O § 5º do Art. 10 estipula que, 'decorridos 30 DIAS, contados do início do teletrabalho, a estação de trabalho do(a) servidor(a) [...] PODERÁ ser desativada'. Cabe ao gestor informar o decurso do tempo à administração.",
+                referencia: "Art. 10, § 5º, Página 5."
+            },
+            // Pergunta 27
+            {
+                pergunta: "Questão 27: Um servidor que sofreu uma penalidade de suspensão, cumprida há 18 meses, solicita sua inclusão no regime de teletrabalho. Ele está apto?",
+                alternativas: [
+                    "A) Não, pois qualquer penalidade impede permanentemente a adesão.",
+                    "B) Não, pois ele só estaria apto após decorridos 2 anos da aplicação da penalidade.",
+                    "C) Sim, pois o impedimento se aplica apenas a penalidades de demissão.",
+                    "D) Sim, pois o prazo de impedimento de 2 anos já foi cumprido.",
+                    "E) A decisão é discricionária do gestor."
+                ],
+                justificativa: "O Art. 11, inciso II, veda a participação em teletrabalho aos servidores que 'tenham sofrido penalidade disciplinar nos 2 ANOS anteriores à solicitação'. Como a penalidade ocorreu há 18 meses, ele ainda está dentro do período de vedação de 24 meses.",
+                referencia: "Art. 11, inciso II, Página 6."
+            },
+            // Pergunta 28
+            {
+                pergunta: "Questão 28: Um servidor, durante seu primeiro ano de serviço em estágio probatório, solicita a possibilidade de trabalhar em teletrabalho. O pedido pode ser deferido?",
+                alternativas: [
+                    "A) Sim, se o gestor atestar seu excelente desempenho.",
+                    "B) Sim, pois não há vedação ao teletrabalho durante o estágio probatório.",
+                    "C) Não, pois a participação em teletrabalho é vedada aos servidores que estejam no 1º ano do estágio probatório.",
+                    "D) Não, o servidor só poderá solicitar após a confirmação no cargo.",
+                    "E) Sim, mas com meta de produtividade 25% maior."
+                ],
+                justificativa: "O Art. 11, inciso VI, veda a participação em teletrabalho aos servidores que 'estejam no 1º ANO do estágio probatório'. A norma permite a participação somente após completarem o primeiro ano de exercício.",
+                referencia: "Art. 11, inciso VI, Página 6."
+            },
+            // Pergunta 29
+            {
+                pergunta: "Questão 29: Um servidor em teletrabalho recebe uma ligação de um advogado e presta as informações solicitadas. Qual dever estabelecido no Art. 12 foi potencialmente violado?",
+                alternativas: [
+                    "A) Manter telefones de contato permanentemente atualizados e ativos.",
+                    "B) Cumprir a meta de produtividade estabelecida.",
+                    "C) Não manter contato com partes ou advogados sem ciência prévia ou, na impossibilidade, posterior do gestor.",
+                    "D) Preservar o sigilo dos dados acessados de forma remota.",
+                    "E) Consultar diariamente sua caixa de correio eletrônico institucional."
+                ],
+                justificativa: "O Art. 12, inciso XI, estabelece o dever de 'NÃO MANTER contato com partes ou advogados(as) sem ciência prévia do(a) gestor(a), se possível, ou, na impossibilidade, posterior'. Ao atender e prestar informações diretamente sem comunicar a chefia, o servidor descumpriu essa regra.",
+                referencia: "Art. 12, inciso XI, Página 7."
+            },
+            // Pergunta 30
+            {
+                pergunta: "Questão 30: Um gestor convoca um servidor em teletrabalho para comparecer ao fórum no dia seguinte. O servidor se recusa, afirmando que seu regime é 100% remoto. A recusa do servidor é justificada?",
+                alternativas: [
+                    "A) Sim, o comparecimento presencial é facultativo.",
+                    "B) Sim, a convocação deve ocorrer com antecedência mínima de 5 dias úteis.",
+                    "C) Não, é dever do servidor atender às solicitações de superiores hierárquicos para comparecimento às dependências do Tribunal, salvo impossibilidade justificada.",
+                    "D) Não, mas o Tribunal deve pagar o auxílio-transporte referente àquele dia.",
+                    "E) Sim, pois reuniões com servidores em teletrabalho devem ser exclusivamente virtuais."
+                ],
+                justificativa: "O Art. 12, inciso II, define como dever do servidor em teletrabalho 'ATENDER às solicitações de superiores hierárquicos para comparecimento às dependências do Tribunal de Justiça, SALVO impossibilidade justificada'. A recusa imotivada é um descumprimento de seus deveres.",
+                referencia: "Art. 12, inciso II, Página 6."
+            },
+            // Pergunta 31
+            {
+                pergunta: "Questão 31: Um servidor em teletrabalho pede ajuda a seu cônjuge para redigir minutas de despachos. A conduta está em conformidade com a Resolução?",
+                alternativas: [
+                    "A) Sim, desde que a qualidade do trabalho seja mantida.",
+                    "B) Sim, pois o que importa é a entrega do trabalho.",
+                    "C) Não, pois é vedada a utilização de terceiros, servidores ou não, para o cumprimento das metas.",
+                    "D) Não, a menos que o cônjuge assine um termo de confidencialidade.",
+                    "E) Sim, se o trabalho for apenas de auxílio e a revisão final for feita pelo servidor."
+                ],
+                justificativa: "O Art. 12, inciso VII, é explícito ao determinar o dever de 'CUMPRIR diretamente as atividades atribuídas [...], sendo VEDADA a utilização de terceiros, servidores(as) ou não, para o cumprimento das metas estabelecidas'. A atividade funcional é pessoal e intransferível.",
+                referencia: "Art. 12, inciso VII, Página 7."
+            },
+            // Pergunta 32
+            {
+                pergunta: "Questão 32: Um gestor recebe uma denúncia motivada e identificada sobre um servidor em teletrabalho que não cumpre metas. Qual o procedimento que o gestor deve adotar?",
+                alternativas: [
+                    "A) Suspender imediatamente o teletrabalho do servidor.",
+                    "B) O servidor deverá prestar, em 2 dias úteis, esclarecimentos ao gestor, que poderá, se for o caso, suspender o teletrabalho.",
+                    "C) Abrir um processo administrativo disciplinar.",
+                    "D) O servidor deverá prestar esclarecimentos em 5 dias úteis.",
+                    "E) Ignorar a denúncia, pois o controle é feito pelo sistema."
+                ],
+                justificativa: "O Art. 13 estabelece que 'o(a) servidor(a) deverá prestar, em 2 DIAS ÚTEIS, esclarecimentos ao(à) gestor(a) da unidade, que PODERÁ, se for o caso, suspender o teletrabalho, comunicando o fato à SGP'. A ação imediata não é a suspensão, mas a solicitação de esclarecimentos.",
+                referencia: "Art. 13, Página 7."
+            },
+            // Pergunta 33
+            {
+                pergunta: "Questão 33: Um gestor está elaborando o plano de trabalho de um servidor. Além da descrição das atividades e metas, quais outros dois itens devem obrigatoriamente constar no plano?",
+                alternativas: [
+                    "A) Horário de início e fim da jornada e modelo do equipamento.",
+                    "B) A periodicidade de comparecimento ao local de trabalho e o cronograma de reuniões para avaliação de desempenho.",
+                    "C) Nome do substituto em caso de férias e senha de acesso.",
+                    "D) Lista de processos prioritários e autorização para residir em outra comarca.",
+                    "E) Termo de confidencialidade e declaração de que o local atende às exigências."
+                ],
+                justificativa: "O Art. 14, inciso II, detalha os componentes do plano de trabalho, incluindo: c) 'a periodicidade em que o(a) servidor(a) [...] deverá comparecer ao local de trabalho'; e d) 'o cronograma de reuniões [...] para avaliação do desempenho'.",
+                referencia: "Art. 14, inciso II, alíneas c e d, Página 7."
+            },
+            // Pergunta 34
+            {
+                pergunta: "Questão 34: Seis meses após a elaboração do plano de trabalho, o gestor percebe que as metas se tornaram inadequadas. O gestor pode alterar o plano?",
+                alternativas: [
+                    "A) Não, o plano é fixo por um ano.",
+                    "B) Sim, mas depende da concordância do servidor e homologação da SGP.",
+                    "C) Sim, o plano de trabalho poderá ser alterado a qualquer tempo, sempre observado o interesse da Administração.",
+                    "D) Não, só por determinação da Presidência.",
+                    "E) Sim, mas apenas para aumentar as metas."
+                ],
+                justificativa: "O parágrafo único do Art. 14 estabelece que 'o plano de trabalho [...] PODERÁ ser alterado a QUALQUER TEMPO, sempre observado o interesse da Administração', conferindo flexibilidade para ajustes.",
+                referencia: "Art. 14, parágrafo único, Página 8."
+            },
+            // Pergunta 35
+            {
+                pergunta: "Questão 35: O gestor de uma unidade precisa reportar informações sobre os servidores em teletrabalho à SGP. Com qual periodicidade e conteúdo deve enviar este relatório?",
+                alternativas: [
+                    "A) Anual, com nome e produtividade.",
+                    "B) Mensal, comunicando apenas desligamentos.",
+                    "C) Semestral, com nome e produtividade dos servidores, além de comunicar eventuais desligamentos.",
+                    "D) Trimestral, com avaliação de desempenho.",
+                    "E) Apenas quando solicitado."
+                ],
+                justificativa: "O Art. 15 determina que compete ao gestor 'enviar relatório SEMESTRAL, com nome e produtividade dos(as) servidores(as) em teletrabalho, além de comunicar eventuais desligamentos [...] à SGP'.",
+                referencia: "Art. 15, Página 8."
+            },
+            // Pergunta 36
+            {
+                pergunta: "Questão 36: A produtividade de um servidor em teletrabalho tem sido igual à média dos servidores presenciais. A avaliação do gestor de que o desempenho está bom está correta?",
+                alternativas: [
+                    "A) Sim, pois está mantendo o padrão da unidade.",
+                    "B) Sim, pois a meta é ser igual ou superior à média.",
+                    "C) Não, pois a produtividade do servidor em teletrabalho deverá ser superior à produtividade aferida na atividade presencial.",
+                    "D) Não, a produtividade deve ser no mínimo 15% superior.",
+                    "E) A avaliação é subjetiva."
+                ],
+                justificativa: "O caput do Art. 18 estabelece que 'A produtividade do(a) servidor(a) em teletrabalho DEVERÁ ser SUPERIOR à produtividade aferida na atividade presencial'. Manter uma produtividade apenas 'igual' não atende ao requisito da norma.",
+                referencia: "Art. 18, caput, Página 8."
+            },
+            // Pergunta 37
+            {
+                pergunta: "Questão 37: Uma servidora com deficiência, em teletrabalho sob as regras do Capítulo IV, atinge produtividade igual à média presencial. Ela está sujeita a desligamento?",
+                alternativas: [
+                    "A) Sim, a regra de produtividade superior se aplica a todos.",
+                    "B) Não, pois os servidores em teletrabalho nos termos do Capítulo IV ficam dispensados do acréscimo de produtividade.",
+                    "C) Sim, mas terá um prazo de 3 meses para se adequar.",
+                    "D) Não, desde que apresente laudo médico.",
+                    "E) A decisão caberá ao gestor."
+                ],
+                justificativa: "O § 3º do Art. 18 cria uma exceção: 'Os(As) servidores(as) em teletrabalho nos termos do Capítulo IV ficam DISPENSADOS(AS) do acréscimo de produtividade'. O Capítulo IV trata dos servidores com deficiência, necessidades especiais ou doença grave.",
+                referencia: "Art. 18, § 3º, Página 8."
+            },
+            // Pergunta 38
+            {
+                pergunta: "Questão 38: Um servidor em teletrabalho decide, por motivos pessoais, retornar ao trabalho presencial. Como a Resolução classifica essa situação?",
+                alternativas: [
+                    "A) Como uma infração.",
+                    "B) O servidor será desligado do teletrabalho, a qualquer tempo, por pedido pessoal.",
+                    "C) O pedido será analisado e poderá ser negado.",
+                    "D) O servidor deverá cumprir um aviso prévio de 30 dias.",
+                    "E) O servidor só pode pedir o desligamento após 1 ano."
+                ],
+                justificativa: "O Art. 19, inciso I, estabelece que o servidor será desligado 'a QUALQUER TEMPO, por pedido pessoal'. Trata-se de um direito do servidor, que não depende de aprovação do gestor.",
+                referencia: "Art. 19, inciso I, Página 9."
+            },
+            // Pergunta 39
+            {
+                pergunta: "Questão 39: A Presidência determina a reestruturação de uma secretaria, extinguindo o teletrabalho para todos. Qual o prazo que um servidor afetado tem para retornar ao trabalho presencial?",
+                alternativas: [
+                    "A) Retorno imediato no dia útil seguinte.",
+                    "B) O prazo de até 5 dias úteis.",
+                    "C) O prazo de 10 dias úteis.",
+                    "D) O prazo de 30 dias.",
+                    "E) Permanecerá em teletrabalho até que uma nova estação seja instalada."
+                ],
+                justificativa: "O § 1º do Art. 19 dispõe que, 'em caso de cessação do teletrabalho, o(a) servidor(a) terá o prazo de ATÉ 5 DIAS ÚTEIS para retorno ao trabalho presencial'.",
+                referencia: "Art. 19, § 1º, Página 9."
+            },
+            // Pergunta 40
+            {
+                pergunta: "Questão 40: Um servidor foi desligado do teletrabalho, mas não há estação de trabalho disponível para ele. Qual o procedimento correto?",
+                alternativas: [
+                    "A) Deve aguardar em casa, sem trabalhar.",
+                    "B) Deve comparecer e dividir uma estação de trabalho.",
+                    "C) O servidor deverá permanecer em teletrabalho enquanto não for instalada uma estação de trabalho para ele.",
+                    "D) O desligamento é cancelado.",
+                    "E) Entra em licença remunerada compulsória."
+                ],
+                justificativa: "O § 2º do Art. 19 estabelece que, 'enquanto não instalada [a estação de trabalho], DEVERÁ o servidor permanecer em teletrabalho', para garantir a continuidade do serviço.",
+                referencia: "Art. 19, § 2º, Página 9."
+            },
+             // Pergunta 41
+            {
+                pergunta: "Questão 41: Um servidor em teletrabalho enfrenta problemas com a configuração da VPN. Ele pode solicitar ajuda à STI?",
+                alternativas: [
+                    "A) Não, a STI não presta suporte a equipamentos pessoais.",
+                    "B) Sim, mas apenas se o problema for no hardware.",
+                    "C) Sim, será permitida a utilização do serviço de suporte ao usuário da STI, de forma remota, para configuração de softwares e aplicativos institucionais.",
+                    "D) Não, ele deve contratar um técnico particular.",
+                    "E) Sim, mas precisará levar seu computador até a sede do Tribunal."
+                ],
+                justificativa: "O parágrafo único do Art. 20 permite que o servidor utilize o serviço de suporte da STI 'para atendimento exclusivo de forma remota dos serviços de configuração e instalação de softwares e aplicativos inerentes às atividades'.",
+                referencia: "Art. 20, parágrafo único, Página 9."
+            },
+            // Pergunta 42
+            {
+                pergunta: "Questão 42: O Grupo de Acompanhamento do Teletrabalho (GA-Tel) está preparando seu relatório de atividades. Qual é a sua principal atribuição em relação à Presidência?",
+                alternativas: [
+                    "A) Propor a suspensão do teletrabalho de servidores com baixa produtividade.",
+                    "B) Apresentar relatórios anuais à Presidência, com descrição dos resultados auferidos e dados sobre o cumprimento dos objetivos da Resolução.",
+                    "C) Decidir sobre os dissensos entre gestores e servidores.",
+                    "D) Capacitar os gestores para a correta aplicação das normas.",
+                    "E) Publicar no DJE a lista de servidores autorizados."
+                ],
+                justificativa: "O Art. 21, parágrafo único, inciso II, especifica que compete ao GA-Tel 'APRESENTAR relatórios ANUAIS à Presidência [...], com descrição dos resultados auferidos e dados sobre o cumprimento dos objetivos'.",
+                referencia: "Art. 21, parágrafo único, inciso II, Página 9."
+            },
+            // Pergunta 43
+            {
+                pergunta: "Questão 43: A qual órgão a Resolução atribui a responsabilidade de promover a capacitação de gestores e servidores envolvidos com o regime de teletrabalho?",
+                alternativas: [
+                    "A) Ao Grupo de Acompanhamento do Teletrabalho - GA-Tel.",
+                    "B) À Corregedoria Geral da Justiça.",
+                    "C) À Presidência do Tribunal de Justiça.",
+                    "D) À Secretaria de Gestão de Pessoas - SGP.",
+                    "E) À Escola Paulista da Magistratura e Escola Judicial dos Servidores."
+                ],
+                justificativa: "O Art. 22 estabelece de forma direta que 'a Secretaria de Gestão de Pessoas SGP promoverá a capacitação de gestores(as) e servidores(as) envolvidos(as) com o regime de teletrabalho'.",
+                referencia: "Art. 22, Página 10."
+            },
+            // Pergunta 44
+            {
+                pergunta: "Questão 44: Um servidor em teletrabalho precisa de um software de edição de planilhas avançado. Ele solicita que o TJ-SP adquira a licença. Como o TJ-SP deve responder?",
+                alternativas: [
+                    "A) Deve adquirir o software, pois é uma ferramenta essencial.",
+                    "B) O TJ-SP não arcará com nenhum custo na aquisição de bens ou serviços para o servidor em teletrabalho.",
+                    "C) O servidor deve adquirir e será reembolsado em 50%.",
+                    "D) O TJ-SP fornecerá acesso remoto a um computador licenciado.",
+                    "E) A aquisição pode ser aprovada, se justificada pelo gestor."
+                ],
+                justificativa: "O caput do Art. 20 é categórico: 'O Tribunal de Justiça NÃO ARCARÁ com nenhum custo na aquisição de bens ou serviços para o(a) servidor(a) em teletrabalho'. Isso reforça o princípio do custo zero.",
+                referencia: "Art. 20, caput, Página 9."
+            },
+            // Pergunta 45
+            {
+                pergunta: "Questão 45: Um Assistente Jurídico em gabinete de Desembargador tem seu pedido de teletrabalho autorizado. É necessário comunicar essa autorização à SGP?",
+                alternativas: [
+                    "A) Sim, toda autorização deve ser comunicada à SGP em até 10 dias úteis.",
+                    "B) Sim, mas o prazo é de 30 dias.",
+                    "C) Não, os servidores ocupantes do cargo de assistente jurídico, entre outros, ficam dispensados da comunicação de teletrabalho à SGP.",
+                    "D) Não, a comunicação é feita diretamente à Presidência.",
+                    "E) Sim, e a falta de comunicação torna a autorização nula."
+                ],
+                justificativa: "O § 7º do Art. 10 estabelece uma lista de exceções, dispensando expressamente 'os(as) servidores(as) ocupantes dos cargos de assistente jurídico, assistente judiciário, escrevente técnico judiciário lotado(a) em gabinete de Desembargador(a)...' de tal procedimento.",
+                referencia: "Art. 10, § 7º, Página 6."
+            },
+             // Pergunta 46
+            {
+                pergunta: "Questão 46: Um servidor teve sua avaliação de desempenho mais recente com conceito 'regular'. Ele pode ser impedido de participar do teletrabalho com base nesse critério?",
+                alternativas: [
+                    "A) Não, apenas uma avaliação negativa seria impeditiva.",
+                    "B) Sim, pois é vedada a participação a quem não tenha alcançado conceito positivo na avaliação de desempenho mais recente.",
+                    "C) A decisão é do gestor.",
+                    "D) Não, o critério só se aplica para a renovação.",
+                    "E) Sim, mas poderá se candidatar novamente após 3 meses."
+                ],
+                justificativa: "O Art. 11, inciso V, veda a participação a servidores que 'não tenham alcançado conceito positivo na avaliação de desempenho mais recente'. Um conceito 'regular' pode não ser considerado 'positivo' no contexto da norma, que exige desempenho satisfatório como pré-requisito.",
+                referencia: "Art. 11, inciso V, Página 6."
+            },
+            // Pergunta 47
+            {
+                pergunta: "Questão 47: Um servidor foi removido a pedido. Três meses após assumir na nova unidade, ele solicita adesão ao teletrabalho. Existe algum impedimento?",
+                alternativas: [
+                    "A) Não, a remoção não interfere.",
+                    "B) Sim, é vedada a participação a servidores que tenham sido relotados por remoção nos últimos 6 meses.",
+                    "C) Sim, o impedimento para servidores removidos é de 12 meses.",
+                    "D) Não, desde que o novo gestor concorde.",
+                    "E) Sim, a menos que já estivesse em teletrabalho na unidade anterior."
+                ],
+                justificativa: "O Art. 11, inciso IV, veda a participação para servidores que 'tenham sido relotados(as) pelo processo de remoção, nos últimos 6 MESES'. Como o servidor foi removido há apenas 3 meses, ele se encontra dentro do período de carência.",
+                referencia: "Art. 11, inciso IV, Página 6."
+            },
+            // Pergunta 48
+            {
+                pergunta: "Questão 48: Um servidor foi desligado do teletrabalho por não atingir as metas. Quatro meses depois, ele solicita novamente a inclusão no regime. Seu pedido pode ser considerado?",
+                alternativas: [
+                    "A) Sim, pois não há prazo de carência.",
+                    "B) Sim, se o gestor concordar.",
+                    "C) Não, pois quem é desligado por desempenho não pode mais retornar.",
+                    "D) Não, pois ele só poderá solicitar novamente após decorridos 6 meses do desligamento pela razão de não atingimento de metas.",
+                    "E) Não, o prazo de carência é de 1 ano."
+                ],
+                justificativa: "O Art. 11, inciso III, veda a participação de servidores que 'tenham sido desligados(as) do teletrabalho nos últimos 6 MESES, nos termos indicados no artigo 19, inciso IV'. O Art. 19, IV, refere-se ao desligamento por não atingimento de metas. O servidor ainda não cumpriu a carência.",
+                referencia: "Art. 11, inciso III, Página 6."
+            },
+            // Pergunta 49
+            {
+                pergunta: "Questão 49: Um servidor em teletrabalho decide residir em uma cidade a 200 km de sua comarca de lotação. Essa prática é permitida pela Resolução?",
+                alternativas: [
+                    "A) Não, o servidor deve residir na comarca de lotação.",
+                    "B) Sim, o servidor poderá requerer autorização para residir em local diverso de sua lotação, atendido o interesse e a critério da Administração.",
+                    "C) Não, só é permitida para servidores em condições especiais.",
+                    "D) Sim, não é necessária qualquer autorização.",
+                    "E) Sim, desde que a distância não exceda 100 km."
+                ],
+                justificativa: "O § 4º do Art. 10 prevê que 'o(A) servidor(a) em regime de teletrabalho poderá requerer, DESDE QUE atendido o interesse e a critério da Administração, autorização para residir em local diverso de sua lotação'. A prática é permitida, mas depende de requerimento e autorização.",
+                referencia: "Art. 10, § 4º, Página 5."
+            },
+            // Pergunta 50
+            {
+                pergunta: "Questão 50: A lista com os nomes dos servidores em teletrabalho foi publicada em janeiro. Em agosto do mesmo ano, ainda não foi atualizada. A periodicidade de atualização está em conformidade com a Resolução?",
+                alternativas: [
+                    "A) Sim, a atualização é anual.",
+                    "B) Não, a atualização deve ser mensal.",
+                    "C) Sim, a Resolução não estabelece prazo.",
+                    "D) Não, a atualização deve ser, no mínimo, semestral.",
+                    "E) Não, a atualização deve ser em tempo real."
+                ],
+                justificativa: "O § 3º do Art. 10 determina que os nomes serão disponibilizados no Portal da Transparência, 'com atualização MÍNIMA SEMESTRAL'. A ausência de atualização em agosto indica descumprimento do prazo mínimo estabelecido.",
+                referencia: "Art. 10, § 3º, Página 5."
+            }
+        ];
+
+        const quizContainer = document.getElementById('quiz-container');
+
+        quizData.forEach((item, index) => {
+            const questionElement = document.createElement('div');
+            questionElement.className = 'bg-white rounded-lg shadow-md p-6';
+
+            let alternativesHtml = '<div class="space-y-3 mt-4">';
+            item.alternativas.forEach(alt => {
+                alternativesHtml += `<p class="text-gray-700">${alt}</p>`;
+            });
+            alternativesHtml += '</div>';
+
+            questionElement.innerHTML = `
+                <div class="font-semibold text-lg text-gray-900">${item.pergunta}</div>
+                ${alternativesHtml}
+                <div class="mt-5">
+                    <button onclick="toggleJustificativa(${index})" class="toggle-btn bg-blue-600 text-white font-semibold py-2 px-4 rounded-lg hover:bg-blue-700 transition duration-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50">
+                        Mostrar Justificativa
+                    </button>
+                    <div id="justificativa-${index}" class="justificativa mt-4 p-4 bg-gray-50 border-l-4 border-blue-500 rounded-r-lg">
+                        <p class="font-bold">Justificativa:</p>
+                        <p>${item.justificativa}</p>
+                        <p class="text-sm text-gray-500 mt-2"><strong>Referência:</strong> ${item.referencia}</p>
+                    </div>
+                </div>
+            `;
+            quizContainer.appendChild(questionElement);
+        });
+
+        function toggleJustificativa(index) {
+            const justificativa = document.getElementById(`justificativa-${index}`);
+            const button = document.querySelector(`#quiz-container > div:nth-child(${index + 1}) .toggle-btn`);
+            
+            justificativa.classList.toggle('visivel');
+
+            if (justificativa.classList.contains('visivel')) {
+                button.textContent = 'Ocultar Justificativa';
+                button.classList.remove('bg-blue-600', 'hover:bg-blue-700');
+                button.classList.add('bg-red-600', 'hover:bg-red-700');
+            } else {
+                button.textContent = 'Mostrar Justificativa';
+                button.classList.remove('bg-red-600', 'hover:bg-red-700');
+                button.classList.add('bg-blue-600', 'hover:bg-blue-700');
+            }
+        }
+    </script>
+
+</body>
+</html>
